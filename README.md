@@ -1,6 +1,4 @@
-A desktop application built using **Java** and **JavaFX** for managing players and teams in the Indian Premier League (IPL). The project provides an interactive interface to search, analyze, transfer, and manage cricket players across different franchises.
-
-This project was developed as part of an academic Object-Oriented Programming sessional course CSE-108.
+A desktop application built for managing players and teams in the Indian Premier League (IPL). The project provides an interactive interface to search, analyze, transfer, and manage cricket players across different franchises.
 
 ---
 
